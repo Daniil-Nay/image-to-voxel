@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pt
+*.stl
+data_3dmodel/
+runs/
+_voxel_cache_*/
